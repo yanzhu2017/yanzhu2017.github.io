@@ -5,6 +5,8 @@ permalink: /papers
 ---
 ## Publications
 
+* [Euclidean designs obtained from Q-polynomial coherent configurations](https://link.springer.com/article/10.1007/s10801-026-01561-4), joint work with Yuchen Jiang, Chengju Wu.\\ Journal of Algebraic Combinatorics (2026) 64:10.
+
 * [Multivariate P- and/or Q-polynomial association schemes](https://www.sciencedirect.com/science/article/pii/S0097316525000202), joint work with [Eiichi Bannai](https://www.genealogy.math.ndsu.nodak.edu/id.php?id=11296), Hirotake Kurihara, [Da Zhao](http://zhaoda.org/).\\
  Journal of Combinatorial Theory, Series A 213 (2025), 106025.
 
@@ -67,5 +69,7 @@ Discrete Mathematics 339(2), 957–973, 2016.
 Proceedings of the Steklov Institute of Mathematics 288(1), 189–202, 2015.
 
 
-## Submitted
+
+
+
 
