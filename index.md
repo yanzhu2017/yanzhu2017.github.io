@@ -6,7 +6,7 @@ permalink: /
 
 # 朱 艳 Yan Zhu
 
-* I am currently an Associate Professor in the College of Science at [University of Shanghai for Science and Technology (USST)](https://www.usst.edu.cn/main.htm). 
+* I am currently an Associate Professor in School of Mathematics at [University of Shanghai for Science and Technology (USST)](https://www.usst.edu.cn/main.htm). 
 
 
 ## Contact
