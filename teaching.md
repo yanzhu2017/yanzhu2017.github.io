@@ -17,5 +17,4 @@ permalink: /teaching
 ## Graduate
 
 * Algebraic Combinatorics (代数组合), USST. \\
-    Textbook:  [Algebraic Combinatorics](https://www.degruyter.com/document/doi/10.1515/9783110630251/html). 
-    Eiichi Bannai, Etsuko Bannai, Ito Tatsuro and Rie Tanaka.
+    Textbook: [代数组合](https://xuanshu.hep.com.cn/front/book/findBookDetails?bookId=687fc4e3e119ac9729a44d10)朱艳 赵达 译. Eiichi Bannai, Etsuko Bannai, Tatsuro Ito, Rie Tanaka 著[Algebraic Combinatorics](https://www.degruyter.com/document/doi/10.1515/9783110630251/html).  
